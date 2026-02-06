@@ -1,0 +1,45 @@
+@import "tailwindcss";
+
+:root {
+  --background: 255 240 245;
+  /* Soft pink background */
+  --foreground: 255 105 180;
+  /* Hot pink text */
+}
+
+@theme {
+  --font-geist-sans: "Inter", sans-serif;
+  --font-great-vibes: "Great Vibes", cursive;
+}
+
+body {
+  @apply bg-pink-50 text-pink-900 overflow-hidden;
+  font-family: var(--font-geist-sans), Arial, sans-serif;
+}
+
+.glass-card {
+  @apply bg-white/30 backdrop-blur-md border border-white/50 shadow-xl rounded-3xl;
+}
+
+.floating-heart {
+  position: absolute;
+  animation: float 6s ease-in-out infinite;
+  opacity: 0.6;
+}
+
+@keyframes float {
+  0% {
+    transform: translateY(0) scale(1);
+    opacity: 0.6;
+  }
+
+  50% {
+    transform: translateY(-20px) scale(1.1);
+    opacity: 0.8;
+  }
+
+  100% {
+    transform: translateY(0) scale(1);
+    opacity: 0.6;
+  }
+}
